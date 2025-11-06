@@ -1,5 +1,7 @@
 package WarshallConNombresComentado;
 
+import java.util.Scanner; //Libreria para leer datos desde teclado
+
 public class E6 {
 	
 	// Definimos el número de nodos del grafo
@@ -21,7 +23,9 @@ public class E6 {
             {0, 0, 0, 1}  // Desde D: solo puede ir a D
         };
 
-
+        String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
 
         
         // Mostramos la matriz inicial con nombres
@@ -37,6 +41,12 @@ public class E6 {
         // Mostramos la matriz resultante con todos los caminos
         System.out.println("\nMatriz de cierre transitivo (todos los caminos posibles):");
         mostrarMatrizConNombres(cierreTransitivo); // Llamamos nuevamente a la función de impresión
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
     }
 
     /**

@@ -71,7 +71,7 @@ public class E9 {
         primMST(graph, V);
 
         System.out.println("\n---------------------------------");
-        System.out.println("    Créditos para el equipo 9");
+        System.out.println("    Créditos: Gaona Alcantar Diego Angel");
         System.out.println("---------------------------------");
 
         System.out.println("\nPresiona Enter para cerrar el programa...");

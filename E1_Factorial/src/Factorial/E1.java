@@ -8,17 +8,30 @@ import java.util.Scanner; // Importa la clase Scanner que permite leer datos ing
 public class E1 {
 	
 	 public static void main(String[] args) { // Método principal donde inicia la ejecución del programa
-	        // Muestra instrucciones iniciales al usuario
+	       
+		 	String tecla;
+	        
+	        //Scanner teclado=new Scanner(System.in);
+		 
+		 
+		 // Muestra instrucciones iniciales al usuario
 	        System.out.println("Sigue los pasos solicitados para ejecutar de manera correcta el programa.");
 	        System.out.println("Código realizado por Gaona Alcantar Diego Angel\n");
 
 	        Scanner sc = new Scanner(System.in); // Crea un objeto Scanner para poder leer la entrada del usuario
 	        System.out.print("Introduce un número: "); // Solicita al usuario que introduzca un número
 	        int n = sc.nextInt(); // Almacena el número ingresado en la variable 'n'
-	        sc.close(); // Cierra el objeto Scanner para liberar memoria y recursos del sistema
+	        sc.nextLine(); 
 
 	        // Muestra en pantalla el resultado del cálculo del factorial
 	        System.out.println("El factorial de " + n + " es: " + factorial(n));
+	        
+	        tecla= sc.nextLine();
+	        
+	        //teclado.close();
+	        sc.close(); // Cierra el objeto Scanner para liberar memoria y recursos del sistema
+				
+	        System.out.println("Continuando con el programa...");
 	    }
 
 	    // Método recursivo que calcula el factorial de un número

@@ -1,12 +1,14 @@
 package ochoReynas;
 
+import java.util.Scanner;
+
 /**
  * Implementación del Algoritmo de las 8 Reinas
  * utilizando el esquema de Vuelta Atrás (Backtracking)
  * proporcionado por el usuario.
  */
 
-public class E1 {
+public class E2 {
 	
 	// N es el tamaño del tablero (8x8)
     private static final int N = 8;
@@ -27,7 +29,7 @@ public class E1 {
      * Constructor
      */
     //public OchoReinas() { Originalmente estaba asi se modifico por que la clase prinkcipal cambio
-    public E1() {
+    public E2() {
         // Inicializa el array (Java lo llena de 0s por defecto)
         reinas = new int[N + 1]; 
         solucion = false;
@@ -138,8 +140,13 @@ public class E1 {
      * Método principal (main) para ejecutar la aplicación.
      */
     public static void main(String[] args) {
+    	
+    	String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+    	
         //OchoReinas problema = new OchoReinas(); Originalmante estaba así se realizo el cambio por que la clase principal cambio
-    	E1 problema = new E1();
+    	E2 problema = new E2();
         
         System.out.println("Buscando una solución al problema de las 8 Reinas...");
         
@@ -150,6 +157,14 @@ public class E1 {
         }
         
         System.out.println("\nCódigo Hecho Por Gaona Alcantar Diego Angel");
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
+        
     }
 
 }
+

@@ -131,6 +131,7 @@ public class E1 {
         do {
             // Mostrar opciones del menú
             System.out.println("\n===== MENÚ ÁRBOL BINARIO =====");
+            System.out.println("Programa Elaborado por Gaona Alcantar Diego Angel");
             System.out.println("1. Insertar nodo");
             System.out.println("2. Buscar nodo");
             System.out.println("3. Mostrar recorrido INORDEN");

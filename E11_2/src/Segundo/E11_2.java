@@ -1,5 +1,7 @@
 package Segundo;
 
+import java.util.Scanner; //Libreria para leer datos desde teclado
+
 import java.util.LinkedList;
 
 public class E11_2 {
@@ -30,6 +32,11 @@ public class E11_2 {
     }
 
     public static void main(String[] args) {
+    	
+    	String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+    	
         insertar(10);
         insertar(15);
         insertar(20);
@@ -38,6 +45,13 @@ public class E11_2 {
         insertar(12);
 
         mostrar();
+        
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
     }
 
 }

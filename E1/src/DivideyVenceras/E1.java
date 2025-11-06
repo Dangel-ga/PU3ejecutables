@@ -2,9 +2,18 @@ package DivideyVenceras;
 //Programa que aplica la técnica Divide y Vencerás para encontrar el valor máximo en un arreglo
 //Código realizado por Gaona Alcantar Diego Angel
 
+import java.util.Scanner; //Libreria para leer datos desde teclado
+
+
 
 public class E1 {
 	public static void main(String[] args) { // Método principal donde inicia la ejecución del programa
+		
+		String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+	  
+		
         System.out.println("Sigue los pasos solicitados para ejecutar de manera correcta el programa.");
         System.out.println("Código realizado por Gaoina Alcantar Diego Angel\n");
 
@@ -21,6 +30,14 @@ public class E1 {
 
         // Muestra en pantalla el resultado final obtenido
         System.out.println("El valor máximo en el arreglo es: " + max);
+        
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
+        
     }
 
     /**

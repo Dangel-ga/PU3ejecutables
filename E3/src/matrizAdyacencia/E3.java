@@ -6,6 +6,8 @@ public class E3 {
 	
 	public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        
+        String tecla;
 
         // 1️⃣ Pedimos el número de vértices
         
@@ -32,6 +34,7 @@ public class E3 {
                 } else {
                     System.out.print("¿Existe conexión entre " + nombres[i] + " y " + nombres[j] + "? "); //Se pide al usuario indicar si existe conexión entre un vértice y otro
                     matriz[i][j] = sc.nextInt(); //Se coloca 1 o 0 en la fila y columna que corresponda
+                    sc.nextLine(); // Limpia el buffer
                 }
             }
         }
@@ -61,7 +64,14 @@ public class E3 {
             }
         }
 
+        
+        
+        tecla= sc.nextLine();
+        
+        //teclado.close();
         sc.close();
+			
+        System.out.println("Continuando con el programa...");
     }
 
 }

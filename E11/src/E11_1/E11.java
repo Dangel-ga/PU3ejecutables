@@ -1,5 +1,7 @@
 package E11_1;
 
+import java.util.Scanner; //Libreria para leer datos desde teclado
+
 public class E11 {
 	
 	static String[] tabla = new String[10];
@@ -36,6 +38,10 @@ public class E11 {
 
     public static void main(String[] args) {
     	
+    	String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+    	
     	
         insertar("Karen");
         insertar("Luis");
@@ -43,6 +49,14 @@ public class E11 {
         insertar("Miguel");
 
         mostrar();
+        
+        
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
     }
 
 }

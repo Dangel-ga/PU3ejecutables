@@ -1,11 +1,12 @@
-package Equipo1;
+package hanoi;
 
 //Programa para resolver las Torres de Hanoi
 
 //Código realizado por Gaona Alcantar Diego
 
+import java.util.Scanner;
 
-public class TorresDeHanoi {
+public class E1 {
 	
 	 /**
      * Resuelve el rompecabezas de las Torres de Hanoi de forma recursiva.
@@ -36,12 +37,25 @@ public class TorresDeHanoi {
     }
 
     public static void main(String[] args) {
+    	
+    	String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+	  
         // Muestra instrucciones iniciales al usuario
         System.out.println("Sigue los pasos solicitados para ejecutar de manera correcta el programa.");
         System.out.println("Código realizado por Gaona Alacantar Diego Angel\n");
         // Ejemplo de uso: Mover 3 discos
         int numeroDeDiscos = 3;
         hanoi(numeroDeDiscos, 'A', 'C', 'B');
+        
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
     }
+
 
 }

@@ -1,5 +1,7 @@
 package Kruska;
 
+import java.util.Scanner; //Libreria para leer datos desde teclado
+
 import java.util.*;
 
 public class E10 {
@@ -31,6 +33,11 @@ public class E10 {
     }
 
     public static void main(String[] args) {
+    	
+    	String tecla;
+        
+        Scanner teclado=new Scanner(System.in);
+	  
         // Grafo con 4 vértices y 5 aristas
         List<Arista> aristas = new ArrayList<>();
         aristas.add(new Arista(0, 1, 10));
@@ -60,6 +67,13 @@ public class E10 {
             }
         }
         System.out.println("Este código fue creado por Gaona Alcantar Diego Angel");
+        
+        tecla= teclado.nextLine();
+        
+        teclado.close();
+			
+        System.out.println("Continuando con el programa...");
+     
         
 
     }

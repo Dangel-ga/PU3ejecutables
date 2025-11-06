@@ -121,6 +121,8 @@ public class E1 {
         Scanner sc = new Scanner(System.in);
         //CaballoSaltador caballo = null;
         E1 caballo = null;
+        
+        
 
         try {
             System.out.println("--- Solución al Problema del Salto del Caballo (8x8) ---");
@@ -128,6 +130,7 @@ public class E1 {
             int x = sc.nextInt();
             System.out.print("Introduce la coordenada Y inicial (1-8): ");
             int y = sc.nextInt();
+            sc.nextLine();
 
             // 1. Crear el objeto CaballoSaltador
             //caballo = new CaballoSaltador(x, y);
@@ -153,9 +156,17 @@ public class E1 {
             // Captura la excepción de "Coordenadas fuera de rango"
             System.err.println("Error: " + e.getMessage());
         } finally {
-            sc.close(); // Cierra el scanner
+            
             System.out.println("\nCódigo Hecho Por Gaona Alcantar Diego Angel");
         }
+        
+        
+        String tecla;
+        
+        tecla= sc.nextLine();
+        
+			
+        System.out.println("Continuando con el programa..."+ tecla);
     }
 
 }
